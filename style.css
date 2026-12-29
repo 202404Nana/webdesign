@@ -107,7 +107,7 @@ h3{
    height:280px;
    padding:10px;
    margin-right:20px;
-   border-redius:10px;
+   border-radius:10px;
    background-color:burlywood;
    float:left;
 }
@@ -119,7 +119,7 @@ h4{
    line-height:60px;
    color:darkred;
    text-align:center;
-   border-redius:10px;
+   border-radius:10px;
    background-image:url(../images/goldpanel.png);
 }
 #classic{clear:both;}
@@ -127,7 +127,7 @@ h4{
     width:280px;
     padding:10px;
     margin-right:20px;
-    border-redius:10px;
+    border-radius:10px;
     background-color:burlywood;
     float:left;
 }
