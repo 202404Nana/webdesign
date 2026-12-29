@@ -34,7 +34,7 @@ header{
   float:left;
 }
 h1{
-  flont-size:28px;
+  font-size:28px;
   color:crimson;
 }
 /* ナビゲーション　CSS */
@@ -42,11 +42,11 @@ nav{
    padding-left:10px;
    padding-right:10px;
 }
-nav ul{list-style-type:nose;}
+nav ul{list-style-type:none;}
 nav li{
    width:160px;
    height:60px;
-   flont:left;
+   float:left;
 }
 nav a{
    display:block;
@@ -59,7 +59,7 @@ nav a{
 nav a:hover{
    color:crimson;
    font-weight:bold;
-   background-images:url(../images/silvar.png);
+   background-image:url(../images/silvar.png);
 }
 /* メインコンテンツ　CSS */
 main{
@@ -75,7 +75,7 @@ h2{
    height:60px;
    margin-bottom:20px;
    line-height:60px;
-   text-aligin:center;
+   text-align:center;
    color:darkred;
    background-image:url(../images/silver-h2.png);
 }
@@ -89,13 +89,13 @@ h3{
     text-align:center;
     color:darkred;
     background-image:url(../images/frame.png);
-    flont:left;
+    float:left;
 }
 .margin_p{
-    marin-top:45px;
-    nargin-left:20px;
+    margin-top:45px;
+    margin-left:20px;
     color:brown;
-    flont:left;
+    float:left;
 }
 #picup_img{
    clear:both;
