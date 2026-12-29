@@ -80,6 +80,7 @@ h2{
    background-image:url(../images/silver-h2.png);
 }
 h3{
+    clear:both;
     width:220px;
     height:70px;
     margin-top:20px;
