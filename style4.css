@@ -1,182 +1,173 @@
 @charset "UTF-8";
-
 /* マテリアルスイーツ CSS */
-
+body{
+     font-family:"Yu Gothic","MS Pゴシック",Meiryo;
+     font-size:16px;
+     background-image:url(.../images/gold_back.jpg);
+     background-repeat:repeat-y;
+}
 /* リセット CSS */
-h1,h2,h3,h4,p,ul,li {
-    margin: 0;
-    padding: 0;
+h1,h2,h3,h4,p,ul,li{
+    margin:0;
+    padding:0;
 }
-
-/* ページ全体 CSS */
-body {
-    font-family: "Yu Gothic", "YuGothic", "MS Pゴシック", Meiryo, sans-serif;
-    font-size: 16px;
-    background-color: antiquewhite;
-    color: #333333;
-    margin: 0;
+/* Webページのセンタリング　CSS */
+#wrap{
+    width:980px;
+    margin:0 auto;
 }
-
-/* Webページのセンタリング CSS */
-#wrap {
-    width: 980px;
-    margin: 0 auto;
-}
-
 /* ヘッダー CSS */
-header {
-    color: brown;
-    background-color: bisque;
-    overflow: hidden;
-    padding: 10px;
+header{
+    color:brown;
+    background-color:bisque;
+    overflow:hidden;
 }
-
-/* ロゴ CSS */
-#logo {
-    display: block;
-    margin-left: 10px;
-    margin-bottom: 10px;
-    float: left;
+#logo{
+    display:block;
+    margin-left:10px;
+    float:left;
 }
-
-/* ヘッダーメッセージ CSS */
-#head_meg {
-    margin-top: 20px;
-    margin-left: 30px;
-    float: left;
+#head_meg{
+    margin-top:20px;
+    nargin-left:70px;
+    float:left;
 }
-
-/* メイン画像 CSS */
-.mainvisual img {
-    display: block;
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
+h1{
+    font-size:28px;
+    color:crimson;
 }
-
 /* ナビゲーション CSS */
-nav {
-    background-color: #e5c84e;
-    overflow: hidden;
-    padding-left: 10px;
-    padding-right: 10px;
+nav{
+	padding-left:10px;
+	padding-right:10px;
 }
-
-nav ul {
-    list-style-type: none;
+nav ul{list-style-type:none;}
+nav li{
+	width:160px;
+	height:60px;
+	float:left;
 }
-
-nav li {
-    width: 160px;
-    height: 60px;
-    float: left;
+nav a{
+	display:block;
+	line-height:60px;
+	text-align:center;
+	color:darkred;
+	text-decoration:none;
+	background-image:url(../images/gold.png);
 }
-
-nav a {
-    display: block;
-    line-height: 60px;
-    text-align: center;
-    color: darkred;
-    text-decoration: none;
+nav a:hover{
+	color:crimson;
+	font-weight:bold;
+	background-image:url(../images/silvar.png);
 }
-
-nav a:hover {
-    color: crimson;
-    font-weight: bold;
-}
-
 /* メインコンテンツ CSS */
-main {
-    padding-top: 20px;
-    padding-left: 20px;
-    padding-bottom: 20px;
-    padding-right: 20px;
-    background-color: antiquewhite;
-    overflow: hidden;
+main{
+	padding-top:20px;
+	padding-left:20px;
+	padding-bottom:20px;
+	background-color:antiquewhite;
+	overflow:hidden;
 }
-
-/* 見出し CSS */
-h1 {
-    font-size: 28px;
-    color: crimson;
+h2{
+	font-size:24px;
+	width:400px;
+	height:60px;
+	margin-bottom:20px;
+	line-height:60px;
+	text-align:center;
+	color:darkred;
+	background-image:url(../images/silver-h2.png);
 }
-
-h2 {
-    font-size: 24px;
-    color: darkred;
-    margin-bottom: 20px;
-    line-height: 60px;
+h3{
+	width:220px;
+	height:70px;
+	margin-top:20px;
+	margin-bottom:20px;
+	font-size:20px;
+	line-height:70px;
+	text-align:center;
+	color:darkred;
+	background-image:url(../images/frame.png);
+	float:left;
 }
-
-h3 {
-    font-size: 20px;
-    color: brown;
-    margin-bottom: 15px;
+.margin_p{
+	margin-top:45px;
+	margin-left:20px;
+	color:brown;
+	float:left;
 }
-
-/* 説明文 CSS */
-section p {
-    font-size: 14px;
-    line-height: 1.8;
-    margin-bottom: 15px;
+#picup_img{
+	clear:both;
+	margin-right:20px;
+	float:left;
 }
-
-/* 店舗情報 CSS */
-table {
-    width: 700px;
-    border-collapse: collapse;
-    margin-top: 15px;
-    margin-bottom: 30px;
+#picup_p{
+	width:440px;
+	height:280px;
+	padding:10px;
+	margin-right:20px;
+	border-radius:10px;
+	background-color:burlywood;
+	float:left;
 }
-
-th {
-    width: 120px;
-    padding: 8px;
-    color: white;
-    background-color: brown;
-    border: 1px solid gray;
-    text-align: center;
+h4{
+	width:200px;
+	height:60px;
+	margin-bottom:10px;
+	font-size:20px;
+	line-height:60px;
+	color:darkred;
+	text-align:center;
+	border-radius:10px;
+	background-image:url(../images/goldpanel.png);
 }
-
-td {
-    padding: 8px;
-    background-color: white;
-    border: 1px solid gray;
+#classic{clear:both;}
+.sweets{
+	width:280px;
+	padding:10px;
+	margin-right:20px;
+	border-radius:10px;
+	background-color:burlywood;
+	float:left;
 }
-
-/* 店舗の地図 CSS */
-.map {
-    display: block;
-    width: 500px;
-    max-width: 100%;
-    height: auto;
-    margin: 20px auto;
+/* 店舗案内・アクセス CSS */
+.shop_section{
+	clear:both;
+	margin-bottom:30px;
 }
-
+.shop_table{
+	clear:both;
+	width:940px;
+	border-collapse:collapse;
+	background-color:#fff;
+	margin-bottom:20px;
+}
+.shop_table th,
+.shop_table td{
+	padding:8px 12px;
+	border:1px solid brown;
+	font-size:14px;
+	text-align:left;
+}
+.shop_table th{
+	width:180px;
+	background-color:darkred;
+	color:#fff;
+	font-weight:normal;
+}
+.shop_map{
+	clear:both;
+	text-align:center;
+}
+.shop_map img{
+	max-width:940px;
+	height:auto;
+	border:1px solid brown;
+}
 /* フッター CSS */
-footer {
-    clear: both;
-    padding: 20px;
-    text-align: right;
-    background-color: bisque;
-    font-size: 12px;
-}
-
-/* スマートフォン対応 CSS */
-@media screen and (max-width: 600px) {
-    #wrap {
-        width: 100%;
-    }
-
-    nav li {
-        width: 33.33%;
-    }
-
-    table {
-        width: 100%;
-    }
-
-    .map {
-        width: 100%;
-    }
+footer{
+	clear:both;
+	padding:20px;
+	text-align:right;
+	background-color:bisque;
 }
